@@ -102,8 +102,8 @@ export const MOCK_CATS: Cat[] = [
 export const ONG_INFO = {
   name: "Bigodes do Bem",
   tagline: "Resgatando, cuidando e conectando gatinhos a lares cheios de amor.",
-  phone: "(21) 99999-1234",
-  email: "contato@bigodesdobem.org.br",
+  phone: "(21) 99999-9999",
+  email: "contato@teste.com.br",
   instagram: "@bigodesdobem.ong",
   address: "Rua das Acácias, 240 - Icaraí, Niterói - RJ",
   visitingHours: "Sábados e Domingos, das 10h às 16h (com agendamento)",
