@@ -112,7 +112,7 @@ export const ONG_INFO = {
 };
 
 export const DONATION_INFO = {
-  pixKey: "doacoes@bigodesdobem.org.br",
+  pixKey: "doacoes@teste.com.br",
   pixKeyType: "E-mail",
   bankName: "Banco Nubank (260)",
   accountHolder: "Associação Protetora Bigodes do Bem",
